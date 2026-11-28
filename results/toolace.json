@@ -1,0 +1,113 @@
+{
+ "captured_at": "2026-11-17T04:56:13Z",
+ "dataset": "toolace",
+ "failure": {
+  "longest_chain_observed": "N/A",
+  "rows_err_then_action_pct": "N/A",
+  "rows_with_failing_run": "N/A - no real execution, errors in text are synthetic-by-design, not counted as failures",
+  "rows_with_rejected_edit": "N/A"
+ },
+ "grounding": {
+  "evidence": "tool returns are generated text inside the dialogue (card states the data is synthetic and model-generated); no execution artifacts exist",
+  "tool_returns_real": false
+ },
+ "hf_id": "Team-ACE/ToolACE",
+ "hf_revision": "6bda777c88d21e5a204703c1ee45597a8fa4f734",
+ "measured_on": "full train split (11300 rows), streamed",
+ "normalization": {
+  "errors_per_1k_tokens": "N/A (synthetic error text, not real errors)",
+  "tool_calls_per_1k_tokens": 0.973
+ },
+ "process": {
+  "assistant_turns_per_row": {
+   "max": 6,
+   "mean": 1.22,
+   "median": 1.0,
+   "min": 1,
+   "n": 11300,
+   "p90": 1
+  },
+  "note": "tool calls are text-embedded [Name(args)] spans written by the model; tool returns are model-written, not executed",
+  "rows_with_tool_result_pct": 7.1,
+  "tool_calls_per_row": {
+   "max": 4,
+   "mean": 0.7,
+   "median": 1.0,
+   "min": 0,
+   "n": 11300,
+   "p90": 1
+  }
+ },
+ "raw_metrics": {
+  "assistant_tokens_per_row": {
+   "max": 1758,
+   "mean": 78.84,
+   "median": 43.5,
+   "min": 7,
+   "n": 11300,
+   "p90": 152
+  },
+  "assistant_turns_per_row": {
+   "max": 6,
+   "mean": 1.22,
+   "median": 1.0,
+   "min": 1,
+   "n": 11300,
+   "p90": 1
+  },
+  "error_results_total": 0,
+  "errors_per_1k_tokens": 0.0,
+  "label": "full train split, streamed",
+  "longest_chain_observed": 0,
+  "recovery_density_per_10k_assistant_tokens": 0.0,
+  "recovery_pairs_total": 0,
+  "rows": 11300,
+  "rows_err_then_action_pct": 0.0,
+  "rows_with_error_pct": 0.0,
+  "rows_with_tool_result_pct": 7.1,
+  "tokens_per_row": {
+   "max": 4744,
+   "mean": 721.48,
+   "median": 648.0,
+   "min": 151,
+   "n": 11300,
+   "p90": 1167
+  },
+  "tokens_total": 8152747,
+  "tokens_total_assistant": 890860,
+  "tool_calls_per_1k_tokens": 0.973,
+  "tool_calls_per_row": {
+   "max": 4,
+   "mean": 0.7,
+   "median": 1.0,
+   "min": 0,
+   "n": 11300,
+   "p90": 1
+  }
+ },
+ "recovery_density": {
+  "definition": "count of (real error -> corrective action) pairs per 10k assistant tokens",
+  "reason": "structurally cannot: tool returns are model-written, no real errors exist",
+  "value": "N/A"
+ },
+ "scale": {
+  "languages": [
+   "English (dialogues); tool schemas for N/A domains"
+  ],
+  "repos": null,
+  "rows": 11300,
+  "splits": {
+   "train": 11300
+  }
+ },
+ "tokens": {
+  "assistant_tokens_total": 890860,
+  "estimated": false,
+  "per_row_median": 648.0,
+  "per_row_p90": 1167,
+  "text_definition": "full dialogue (system+user+assistant+tool returns) with the uniform serializer",
+  "tokenizer": "tiktoken o200k_base",
+  "total": 8152747
+ },
+ "unit": "one dialogue with model-written tool returns"
+}

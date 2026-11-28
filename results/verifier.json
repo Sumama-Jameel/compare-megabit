@@ -1,0 +1,10 @@
+{
+ "action": "ran verify.py in a fresh local clone of megabit-trajectories (temporary clone, since removed)",
+ "why": "Audit check: does the offline verifier actually pass",
+ "command": "python3 verify.py --quiet",
+ "result": "66/66 episodes verified",
+ "exit_code": 0,
+ "date": "2026-11-18",
+ "original_corpus_untouched": true,
+ "pinned_in": "70e02abacb4f961cc943e6a135b4812f7e6eeefc"
+}

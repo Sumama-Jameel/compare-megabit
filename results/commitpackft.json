@@ -1,0 +1,67 @@
+{
+ "captured_at": "2026-11-17T04:56:50Z",
+ "dataset": "commitpackft",
+ "failure": {
+  "longest_chain_observed": "N/A - no process",
+  "rows_err_then_action_pct": "N/A - no process",
+  "rows_with_failing_run": "N/A - no process",
+  "rows_with_rejected_edit": "N/A - no process"
+ },
+ "grounding": {
+  "evidence": "each row is (commit message, before, after); the diff is real human code but there is no agentic process",
+  "tool_returns_real": "N/A - there are no tool calls and no process at all"
+ },
+ "hf_id": "bigcode/commitpackft",
+ "hf_revision": "fc56fe33c030c6daa414c2b112c932b8eed085e6",
+ "measured_on": "seeded random sample n=1000 of the python subset (56025 lines); totals extrapolated with the dataset's own line_count.txt",
+ "normalization": {
+  "errors_per_1k_tokens": "N/A",
+  "tool_calls_per_1k_tokens": "N/A"
+ },
+ "process": {
+  "assistant_turns_per_row": "N/A - no process",
+  "rows_with_tool_result_pct": "N/A - no process",
+  "tool_calls_per_row": "N/A - no process"
+ },
+ "raw_metrics": {
+  "python_sample": {
+   "rows": 1000,
+   "tokens_per_row": {
+    "max": 818,
+    "mean": 252.04,
+    "median": 238.0,
+    "min": 27,
+    "n": 1000,
+    "p90": 393
+   }
+  }
+ },
+ "recovery_density": {
+  "definition": "count of (real error -> corrective action) pairs per 10k assistant tokens",
+  "reason": "structurally cannot: there is no process, hence no errors and no corrective actions",
+  "value": "N/A"
+ },
+ "sampling": {
+  "method": "reservoir over full python data.jsonl stream",
+  "n": 1000,
+  "seed": 17
+ },
+ "scale": {
+  "languages": "per-language line counts in line_count.txt (278 languages)",
+  "n_languages": 278,
+  "repos": "repos field present per row; 3530 distinct repos in the python sample",
+  "rows": 702062,
+  "rows_python": 56025,
+  "total_size_reported": "see dataset card (README.md states the full size)"
+ },
+ "tokens": {
+  "estimated": true,
+  "per_row_median_python": 238.0,
+  "per_row_p90_python": 393,
+  "text_definition": "message + new_contents (the instruction and the changed file - the supervised pair); old_contents is context",
+  "tokenizer": "tiktoken o200k_base",
+  "total_estimated": 167090756,
+  "total_estimated_note": "median python-row tokens x total rows across all languages; estimate, not a measurement"
+ },
+ "unit": "(message, before, after) - no process at all"
+}

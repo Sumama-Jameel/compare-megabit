@@ -1,0 +1,213 @@
+{
+ "swe_smith_tasks": {
+  "hf": "SWE-bench/SWE-smith",
+  "config": "default",
+  "split": "train",
+  "files": [
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+    "filename": "0000.parquet",
+    "size": 7879557
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0001.parquet",
+    "filename": "0001.parquet",
+    "size": 12372587
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0002.parquet",
+    "filename": "0002.parquet",
+    "size": 4122704
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0003.parquet",
+    "filename": "0003.parquet",
+    "size": 10410972
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0004.parquet",
+    "filename": "0004.parquet",
+    "size": 115987159
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0005.parquet",
+    "filename": "0005.parquet",
+    "size": 8833644
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0006.parquet",
+    "filename": "0006.parquet",
+    "size": 11834513
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0007.parquet",
+    "filename": "0007.parquet",
+    "size": 16168489
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0008.parquet",
+    "filename": "0008.parquet",
+    "size": 69004755
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0009.parquet",
+    "filename": "0009.parquet",
+    "size": 13742636
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith/resolve/refs%2Fconvert%2Fparquet/default/train/0010.parquet",
+    "filename": "0010.parquet",
+    "size": 7410190
+   }
+  ]
+ },
+ "swe_smith_traj_tool": {
+  "hf": "SWE-bench/SWE-smith-trajectories",
+  "config": "default",
+  "split": "tool",
+  "files": [
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0000.parquet",
+    "filename": "0000.parquet",
+    "size": 248851790
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0001.parquet",
+    "filename": "0001.parquet",
+    "size": 115563238
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0002.parquet",
+    "filename": "0002.parquet",
+    "size": 99575331
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0003.parquet",
+    "filename": "0003.parquet",
+    "size": 138356054
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0004.parquet",
+    "filename": "0004.parquet",
+    "size": 77754558
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0005.parquet",
+    "filename": "0005.parquet",
+    "size": 122628947
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0006.parquet",
+    "filename": "0006.parquet",
+    "size": 152807260
+   },
+   {
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "config": "default",
+    "split": "tool",
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/refs%2Fconvert%2Fparquet/default/tool/0007.parquet",
+    "filename": "0007.parquet",
+    "size": 121734685
+   }
+  ]
+ },
+ "swe_gym_tasks": {
+  "hf": "SWE-Gym/SWE-Gym",
+  "config": "default",
+  "split": "train",
+  "files": [
+   {
+    "dataset": "SWE-Gym/SWE-Gym",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/SWE-Gym/SWE-Gym/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+    "filename": "0000.parquet",
+    "size": 43644473
+   }
+  ]
+ },
+ "swe_gym_traj": {
+  "hf": "SWE-Gym/OpenHands-SFT-Trajectories",
+  "config": "default",
+  "split": "train.success.oss",
+  "files": [
+   {
+    "dataset": "SWE-Gym/OpenHands-SFT-Trajectories",
+    "config": "default",
+    "split": "train.success.oss",
+    "url": "https://huggingface.co/datasets/SWE-Gym/OpenHands-SFT-Trajectories/resolve/refs%2Fconvert%2Fparquet/default/train.success.oss/0000.parquet",
+    "filename": "0000.parquet",
+    "size": 10379409
+   }
+  ]
+ },
+ "toolace": {
+  "hf": "Team-ACE/ToolACE",
+  "config": "default",
+  "split": "train",
+  "files": [
+   {
+    "dataset": "Team-ACE/ToolACE",
+    "config": "default",
+    "split": "train",
+    "url": "https://huggingface.co/datasets/Team-ACE/ToolACE/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+    "filename": "0000.parquet",
+    "size": 10765454
+   }
+  ]
+ }
+}

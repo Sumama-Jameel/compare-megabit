@@ -1,0 +1,196 @@
+{
+ "captured_at": "2026-11-18T08:05:37Z",
+ "card_cross_checks": {
+  "data_card_failed_tool_executions": 60,
+  "data_card_median_tool_calls": 29,
+  "data_card_sample_tool_calls": 2311,
+  "data_card_total_size": "~63 MB",
+  "measured_median_tool_calls": 29.0,
+  "measured_sample_tef_episodes": 41,
+  "measured_sample_tef_messages": 60,
+  "measured_sample_tool_calls": 2311,
+  "note": "samples measured as published"
+ },
+ "dataset": "megabit",
+ "failure": {
+  "ci95": {
+   "err_then_action_pct_ci95": [
+    81.818,
+    95.455
+   ],
+   "failing_run_pct_ci95": [
+    81.818,
+    95.455
+   ],
+   "method": "percentile bootstrap over rows (with replacement)",
+   "n": 66,
+   "n_resamples": 10000,
+   "recovery_density_ci95": [
+    4.597,
+    9.012
+   ],
+   "seed": 17
+  },
+  "definition_notes": {
+   "any_failed_tool_call": "union of any 'Tool execution failed' result and any non-zero exit",
+   "any_failing_run_signal": "union of failing_pytest, traceback, non-zero exit",
+   "error_output": "raw tool_result containing 'Traceback (most recent call last)'",
+   "failing_pytest": "raw bash tool_result containing pytest output with a failure summary line",
+   "rejected_edit": "edit-tool result that is an explicit tool-execution failure (raw layer; sample layer also counted)"
+  },
+  "longest_chain_observed": 4,
+  "rows_err_then_action_pct": 89.4,
+  "rows_with_any_failed_tool_call": 50,
+  "rows_with_any_failing_run_signal": 48,
+  "rows_with_error_pct": 89.4,
+  "rows_with_failing_pytest_raw": 25,
+  "rows_with_failing_run": 89.4,
+  "rows_with_failing_run_definition": "unified detector on the serialized sample layer (% of all 66 episodes)",
+  "rows_with_nz_exit_raw": 26,
+  "rows_with_rejected_edit_raw": 9,
+  "rows_with_rejected_edit_sample": 8,
+  "rows_with_tool_execution_failed_raw": 43,
+  "rows_with_traceback_raw": 31
+ },
+ "grounding": {
+  "evidence": "every raw tool_result carries exit_code and duration_ms; outputs contain STDOUT/STDERR sections, tracebacks, pytest summaries",
+  "exit_code_coverage_pct": 38.8,
+  "raw_tool_results": 2541,
+  "raw_with_duration": 1679,
+  "raw_with_exit_code": 987,
+  "raw_with_stderr_or_traceback": 93
+ },
+ "hf_id": "local megabit-trajectories corpus (read-only)",
+ "measured_on": "all 66 published episodes, sample layer; raw layer cross-checked",
+ "normalization": {
+  "errors_per_1k_tokens": 0.147,
+  "tool_calls_per_1k_tokens": 1.485
+ },
+ "process": {
+  "assistant_turns_per_row": {
+   "max": 121,
+   "mean": 34.62,
+   "median": 27.0,
+   "min": 10,
+   "n": 66,
+   "p90": 53
+  },
+  "rows_with_tool_result_pct": 100.0,
+  "sample_layer_tool_calls": 2311,
+  "tool_calls_per_row": {
+   "max": 100,
+   "mean": 35.02,
+   "median": 29.0,
+   "min": 11,
+   "n": 66,
+   "p90": 57
+  }
+ },
+ "raw_metrics": {
+  "assistant_tokens_per_row": {
+   "max": 22614,
+   "mean": 4606.02,
+   "median": 3083.5,
+   "min": 805,
+   "n": 66,
+   "p90": 10082
+  },
+  "assistant_turns_per_row": {
+   "max": 121,
+   "mean": 34.62,
+   "median": 27.0,
+   "min": 10,
+   "n": 66,
+   "p90": 53
+  },
+  "error_results_total": 228,
+  "errors_per_1k_tokens": 0.147,
+  "label": "sample transcripts (the text you would train on)",
+  "longest_chain_observed": 4,
+  "recovery_density_per_10k_assistant_tokens": 6.48,
+  "recovery_pairs_total": 197,
+  "rows": 66,
+  "rows_err_then_action_pct": 89.4,
+  "rows_with_error_pct": 89.4,
+  "rows_with_tool_result_pct": 100.0,
+  "tokens_per_row": {
+   "max": 73642,
+   "mean": 23580.09,
+   "median": 20439.0,
+   "min": 6330,
+   "n": 66,
+   "p90": 40812
+  },
+  "tokens_total": 1556286,
+  "tokens_total_assistant": 303997,
+  "tool_calls_per_1k_tokens": 1.485,
+  "tool_calls_per_row": {
+   "max": 100,
+   "mean": 35.02,
+   "median": 29.0,
+   "min": 11,
+   "n": 66,
+   "p90": 57
+  }
+ },
+ "recovery_density": {
+  "assistant_tokens": 303997,
+  "ci95": [
+   4.597,
+   9.012
+  ],
+  "definition": "count of (real error -> corrective action) pairs per 10k assistant tokens",
+  "error_detector": [
+   "Traceback \\(most recent call last\\)",
+   "^Tool execution failed:",
+   "={2,}\\s*\\d+\\s+(failed|error)",
+   "^FAILED\\b",
+   "^ERROR\\b",
+   "command not found",
+   "SyntaxError",
+   "[Ee]xited with (?:code|exit code) [1-9]",
+   "exit code: [1-9]"
+  ],
+  "recovery_pairs": 197,
+  "value": 6.48
+ },
+ "scale": {
+  "episodes": 66,
+  "languages": [
+   "Python"
+  ],
+  "models": [
+   "codestral-latest",
+   "deepseek-v4.1-flash:free",
+   "stealth/space-bunny-alpha"
+  ],
+  "n_models": 3,
+  "n_repos": 5,
+  "repos": [
+   "attrs",
+   "cli",
+   "click",
+   "packaging",
+   "tenacity"
+  ],
+  "rows": 66,
+  "splits": {
+   "action_only": 56,
+   "legacy_unplanned": 6,
+   "network_dependent": 1,
+   "quarantine_test_only": 1,
+   "retained": 2
+  },
+  "total_size_reported": "~63 MB (DATA_CARD)"
+ },
+ "tokens": {
+  "assistant_tokens_total": 303997,
+  "estimated": false,
+  "per_row_median": 20439.0,
+  "per_row_p90": 40812,
+  "text_definition": "sample.jsonl transcript serialized with the uniform serializer (system/user/assistant/tool_calls/tool results)",
+  "tokenizer": "tiktoken o200k_base",
+  "total": 1556286
+ },
+ "unit": "one full executed session (episode)"
+}

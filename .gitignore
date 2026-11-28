@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+logs/
+raw_samples/
+_render_*.html
+.DS_Store

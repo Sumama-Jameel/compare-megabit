@@ -1,0 +1,209 @@
+{
+ "captured_at": "2026-11-17T18:54:50Z",
+ "dataset": "swe_gym",
+ "failure": {
+  "ci95": {
+   "err_then_action_pct_ci95": [
+    75.764,
+    82.892
+   ],
+   "failing_run_pct_ci95": [
+    75.764,
+    82.892
+   ],
+   "method": "percentile bootstrap over rows (with replacement)",
+   "n": 491,
+   "n_resamples": 10000,
+   "recovery_density_ci95": [
+    9.459,
+    12.107
+   ],
+   "seed": 17
+  },
+  "longest_chain_observed": 9,
+  "rows_err_then_action_pct": 79.4,
+  "rows_with_failing_run": 79.4,
+  "rows_with_failing_run_definition": "pct of trajectories whose observations hit the unified error detector",
+  "rows_with_rejected_edit": "not measurable from shipped fields (no rejected-edit flag in the artifact)"
+ },
+ "grounding": {
+  "evidence": "trajectories were collected by executing commands in the SWE-Gym environment (paper); observations carry command output, tracebacks, test failures",
+  "tool_returns_real": true
+ },
+ "hf_id": "SWE-Gym/SWE-Gym + SWE-Gym/OpenHands-SFT-Trajectories",
+ "hf_revision": "bb94ed9e39bbeb96a7fcbfb533b80f25a7fd59cb",
+ "measured_on": "all 2438 tasks; all 491 trajectories (success.oss split)",
+ "normalization": {
+  "errors_per_1k_tokens": 0.163,
+  "tool_calls_per_1k_tokens": 1.018
+ },
+ "process": {
+  "assistant_turns_per_row": {
+   "max": 50,
+   "mean": 19.61,
+   "median": 16,
+   "min": 6,
+   "n": 491,
+   "p90": 33
+  },
+  "measured_on_artifact": "trajectories (491 rows, train.success.oss)",
+  "rows_with_tool_result_pct": 100.0,
+  "tool_calls_per_row": {
+   "max": 50,
+   "mean": 17.88,
+   "median": 15,
+   "min": 5,
+   "n": 491,
+   "p90": 31
+  }
+ },
+ "raw_metrics": {
+  "tasks": {
+   "assistant_tokens_per_row": {
+    "max": 0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2438,
+    "p90": 0
+   },
+   "assistant_turns_per_row": {
+    "max": 0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2438,
+    "p90": 0
+   },
+   "error_results_total": 0,
+   "errors_per_1k_tokens": 0.0,
+   "label": "tasks",
+   "longest_chain_observed": 0,
+   "recovery_density_per_10k_assistant_tokens": null,
+   "recovery_pairs_total": 0,
+   "rows": 2438,
+   "rows_err_then_action_pct": 0.0,
+   "rows_with_error_pct": 0.0,
+   "rows_with_tool_result_pct": 0.0,
+   "tokens_per_row": {
+    "max": 397172,
+    "mean": 1931.32,
+    "median": 1331.5,
+    "min": 135,
+    "n": 2438,
+    "p90": 3378
+   },
+   "tokens_total": 4708549,
+   "tokens_total_assistant": 0,
+   "tool_calls_per_1k_tokens": 0.0,
+   "tool_calls_per_row": {
+    "max": 0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2438,
+    "p90": 0
+   }
+  },
+  "trajectories": {
+   "assistant_tokens_per_row": {
+    "max": 14975,
+    "mean": 2670.99,
+    "median": 2166,
+    "min": 381,
+    "n": 491,
+    "p90": 4388
+   },
+   "assistant_turns_per_row": {
+    "max": 50,
+    "mean": 19.61,
+    "median": 16,
+    "min": 6,
+    "n": 491,
+    "p90": 33
+   },
+   "error_results_total": 1409,
+   "errors_per_1k_tokens": 0.163,
+   "label": "OpenHands SFT trajectories (train.success.oss)",
+   "longest_chain_observed": 9,
+   "recovery_density_per_10k_assistant_tokens": 10.721,
+   "recovery_pairs_total": 1406,
+   "rows": 491,
+   "rows_err_then_action_pct": 79.4,
+   "rows_with_error_pct": 79.4,
+   "rows_with_tool_result_pct": 100.0,
+   "tokens_per_row": {
+    "max": 71717,
+    "mean": 17561.57,
+    "median": 15374,
+    "min": 2529,
+    "n": 491,
+    "p90": 29793
+   },
+   "tokens_total": 8622732,
+   "tokens_total_assistant": 1311456,
+   "tool_calls_per_1k_tokens": 1.018,
+   "tool_calls_per_row": {
+    "max": 50,
+    "mean": 17.88,
+    "median": 15,
+    "min": 5,
+    "n": 491,
+    "p90": 31
+   }
+  }
+ },
+ "recovery_density": {
+  "assistant_tokens": 1311456,
+  "ci95": [
+   9.459,
+   12.107
+  ],
+  "definition": "count of (real error -> corrective action) pairs per 10k assistant tokens",
+  "error_detector": [
+   "Traceback \\(most recent call last\\)",
+   "^Tool execution failed:",
+   "={2,}\\s*\\d+\\s+(failed|error)",
+   "^FAILED\\b",
+   "^ERROR\\b",
+   "command not found",
+   "SyntaxError",
+   "[Ee]xited with (?:code|exit code) [1-9]",
+   "exit code: [1-9]"
+  ],
+  "recovery_pairs": 1406,
+  "value": 10.721
+ },
+ "scale": {
+  "languages": [
+   "Python"
+  ],
+  "n_repos": 11,
+  "repos": [
+   "Project-MONAI/MONAI",
+   "bokeh/bokeh",
+   "conan-io/conan",
+   "dask/dask",
+   "facebookresearch/hydra",
+   "getmoto/moto",
+   "iterative/dvc",
+   "modin-project/modin",
+   "pandas-dev/pandas",
+   "pydantic/pydantic",
+   "python/mypy"
+  ],
+  "rows": 2438,
+  "trajectories": 491
+ },
+ "tokens": {
+  "estimated": false,
+  "task_tokens_per_row_median": 1331.5,
+  "task_tokens_total": 4708549,
+  "text_definition": "tasks: problem_statement + gold patch (no process text shipped); trajectories: full transcript with the uniform serializer",
+  "tokenizer": "tiktoken o200k_base",
+  "trajectory_assistant_tokens_total": 1311456,
+  "trajectory_tokens_per_row_median": 15374,
+  "trajectory_tokens_total": 8622732
+ },
+ "unit": "task = one SWE-Gym row; the OpenHands trajectories are a separate artifact"
+}
