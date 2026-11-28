@@ -82,8 +82,10 @@ The fetch scripts create `data/`, which is not committed. You can point the Mega
 
 MIT for code and docs. See `LICENSE`. Font files use the SIL Open Font License 1.1. See `fonts/OFL.txt`.
 
-## Proof and tutorial
+## Proof, launch post, and tutorial
 
 Contamination proof: [The code was public years ago, the struggle never was](https://dev.to/sumama-jameel/the-code-was-public-years-ago-the-struggle-never-was-and-that-struggle-is-my-startup-3cmm)
+
+Launch post: [I compared my dataset to 4 other datasets and I lost on my own metric](https://dev.to/sumama-jameel/i-compared-my-dataset-to-4-other-datasets-and-i-lost-on-my-own-metric--2n8j). The first writeup of these results, with the losses printed alongside the wins.
 
 Tutorial: [How to compare six datasets that are totally different without going wrong](https://dev.to/sumama-jameel/how-to-compare-6-datasets-that-are-totally-different-without-going-wrong-52ng)
