@@ -88,7 +88,7 @@ Found a crack? Open an issue with the session ID, what you ran, and what the rul
 
 ## Use the data
 
-**Train and report.** Download the [66 episodes](https://huggingface.co/datasets/Sumama-Jameel/megabit-trajectories), train your model, and report the numbers. Good or bad, I want to see them. Email sumamajamil2005@gmail.com or open an issue with your results.
+**Train and report.** Download the [66 episodes](https://github.com/Sumama-Jameel/megabit-trajectories), train your model, and report the numbers. Good or bad, I want to see them. Email sumamajamil2005@gmail.com or open an issue with your results.
 
 **Request a pilot.** Want this on your own repos and tests? Email sumamajamil2005@gmail.com with the subject "MegaBit pilot" and tell me your stack and target capabilities. I will send a scope and a date for a private corpus.
 
