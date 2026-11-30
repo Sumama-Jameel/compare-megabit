@@ -42,25 +42,24 @@ A smaller three dataset view is in `figures/megabit-vs-field-3.png`.
 
 Skip the rebuild. Every measurement is already saved as JSON in `results/`. Open a file, read the number, check it against the table.
 
-## Reproduce
+## How to run
 
-Python 3.10 or newer is needed. Chrome or Chromium is needed to render the tables. Set `CHROME_PATH` if the browser is not on PATH.
-
-Install the packages:
+Copy and paste this. It installs the packages and rebuilds both table images.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-```
-
-Build the two table images:
-
-```bash
 python3 scripts/render_tables.py
 ```
 
-Get the data and rebuild the report:
+Done. Open `figures/megabit-vs-field-5.png` and `figures/megabit-vs-field-3.png`.
+
+You need Python 3.10 or newer and Chrome or Chromium. If the browser is not on PATH, set `CHROME_PATH` to the browser binary.
+
+## Rebuild the numbers (optional)
+
+Get the data and run the checks:
 
 ```bash
 git clone https://github.com/Sumama-Jameel/megabit-trajectories.git ../megabit-trajectories
